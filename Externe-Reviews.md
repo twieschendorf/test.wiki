@@ -1,5 +1,3 @@
-# Externe Reviews
-
 ## Review von Tristan Wieschendorf
 
 **Name des Reviewers:** Tristan Wieschendorf
