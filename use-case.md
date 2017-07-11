@@ -1,1 +1,1 @@
-![photo_2017-07-10_19-34-52](https://user-images.githubusercontent.com/27427356/28031261-fa919e62-65a6-11e7-9446-e08d118788b7.jpg)
+![photo_2017-07-11_10-26-09](https://user-images.githubusercontent.com/27427356/28059233-cacfab7e-6623-11e7-94ba-f4223195896c.jpg)
